@@ -17,12 +17,13 @@ body {
 }
 
 .navbar {
+    position: fixed;
     transition: all 1s;
-    
+    z-index: 1;
     top: 0;
     left: 0;
     font-family: "Kanit", sans-serif;
-    font-size: 20px;
+    font-size: 15px;
     color: #123452;
     display: flex;
     justify-content: space-between;
@@ -32,6 +33,13 @@ body {
     padding: 10px;
     background-color: #ffdead00;
 }
+.carousel-item img{
+    object-fit: cover;
+    height: 100% !important; 
+    width: fit-content;
+    
+}
+
 
 .navbar:hover {
     background-color: #123452;
@@ -47,17 +55,14 @@ body {
     max-width: 450px;
 }
 
-
-
 .navbar:hover #img {
     transition-duration: 1s;
-
     filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(111deg) brightness(105%) contrast(101%);
 }
 
 .navbar:hover #img:hover {
     transition-duration: 1s;
-    filter: brightness(0) saturate(100%) invert(42%) sepia(83%) saturate(3366%) hue-rotate(1deg) brightness(101%) contrast(107%);
+    filter: brightness(0) saturate(100%) invert(82%) sepia(50%) saturate(1676%) hue-rotate(89deg) brightness(100%) contrast(103%);
 }
 
 .navbar img {
@@ -67,7 +72,7 @@ body {
 
 .nav-left, .nav-right {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: space-around;
     border-bottom: 1px solid #123452;
@@ -75,18 +80,40 @@ body {
     max-width: 35%;
     min-width: 150px;
     margin: 0 1%;
+    width: auto;
+}
+
+.nav-right div {
+    margin: 5px;
 }
 
 .button:hover {
-    color: darkorange;
+    color: #00ff99;
     transition-duration: 1s;
 }
 
+@media screen and (max-width: 870px) {
+    .navbar {
+        font-size: 12px;
+        height: 13%;
+    }
+
+    #img {
+        width: 200px;
+        
+    }
+    .nav-left,.nav-right{
+       
+
+        
+}
+}
 @media screen and (max-width: 768px) {
     .navbar {
         flex-direction: column;
-        height: auto;
+        height: 10%;
         padding: 10px;
+        font-size: 10px;
     }
 
     .nav-left, .nav-right {
@@ -94,30 +121,25 @@ body {
         max-width: 100%;
         margin: 5px 0;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     #img {
-        max-height: 100px;
-        width: auto;
+        width: 200px;
+        height: 100px;
         margin: 0 auto;
     }
 }
 
 @media screen and (max-width: 480px) {
     .navbar {
-        font-size: 16px;
-    }
-
-    .nav-left, .nav-right {
-        font-size: 14px;
+        font-size: 10px;
+        height: 8%;
     }
 
     #img {
-        max-height: 80px;
+        width: 150px;
+        height: 50px;
         margin: 0 auto;
-    }
-
-    .button {
-        font-size: 12px;
     }
 }
