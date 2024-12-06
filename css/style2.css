@@ -1,0 +1,113 @@
+.navbar{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    height: 15%;
+    width: 100%;
+    z-index: 2;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+.carousel{
+    border: 1px solid #cccfcc4f;
+}
+.navbar #logo{
+    height: 100px;
+    width: 400px;
+    margin-left: 100px;
+}
+header{
+    display: flex;
+    flex-direction: column;
+}
+.main{
+    display:flex ;
+    flex-direction: column;
+    height: 100vh;
+   
+
+}
+.nav{
+    
+    height: 8%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Kanit", sans-serif;
+    color: #123452;
+
+}
+
+
+.main-b{
+  
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    
+}
+.card{
+    
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc0fc;
+    font-family: "Parkinsans", sans-serif;
+    border-radius: 10px;
+    width: 25%;
+    height: 600px;
+}
+.card:hover{
+    box-shadow: 1px 1px 10px  #ccc;
+}
+.card img{border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 100%;
+    height: 300px;
+   
+}
+.buttons{
+display: flex;
+    width: 70%;
+    justify-content: space-around;
+
+}
+.social img{
+    
+  
+
+
+}
+.text{
+    padding: 20px;
+}
+p{
+    font-family: "Kanit", sans-serif;
+    font-size: 20px;
+}
+.button{ display: flex;
+justify-content: space-around;
+width: 20%;
+align-items: center;
+}
+
+.hide{
+
+
+}
+
+.social{
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    height:  60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.nav-right{
+    display: flex;
+    width: 10%;
+    justify-content: space-around;
+}

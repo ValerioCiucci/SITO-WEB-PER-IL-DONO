@@ -37,6 +37,7 @@ body {
     object-fit: cover;
     height: 100% !important; 
     width: fit-content;
+    margin-top: 200px;
     
 }
 
