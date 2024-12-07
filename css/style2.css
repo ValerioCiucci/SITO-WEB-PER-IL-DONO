@@ -1,3 +1,10 @@
+
+*{
+
+    transition: all;
+    transition-duration: 1s;
+}
+
 .navbar{
     position: fixed;
     display: flex;
@@ -9,7 +16,10 @@
     border-bottom: 1px solid #ccc;
 }
 .carousel{
-    border: 1px solid #cccfcc4f;
+   
+    
+    box-shadow: 1px 1px 10px  #ccc;
+
 }
 .navbar #logo{
     height: 100px;
@@ -24,6 +34,8 @@ header{
     display:flex ;
     flex-direction: column;
     height: 100vh;
+    
+
    
 
 }
@@ -36,7 +48,7 @@ header{
     align-items: center;
     font-family: "Kanit", sans-serif;
     color: #123452;
-
+    background-color:white
 }
 
 
@@ -45,6 +57,27 @@ header{
     display: flex;
     width: 100%;
     justify-content: space-around;
+    
+
+
+   
+position: relative;
+
+
+}
+body{
+    
+  
+  
+   
+    
+    background-size: cover;
+    
+    
+   
+    background-image: url("../img/freepik__upload__88897_enhanced.jpeg");
+    background-repeat: no-repeat;
+    
     
 }
 .card{
@@ -64,6 +97,8 @@ header{
     border-top-right-radius: 10px;
     width: 100%;
     height: 300px;
+    box-shadow: 0 1px 5px  #ccc;
+
    
 }
 .buttons{
@@ -110,4 +145,37 @@ align-items: center;
     display: flex;
     width: 10%;
     justify-content: space-around;
+}
+
+.main-c{
+    display: flex;
+margin-top: 50px;
+    padding: 100px;
+    
+
+
+  
+    height: 40vh;
+}
+.main-c::before{
+ 
+    
+   
+    content: "";
+    position: absolute;
+    z-index: 0;
+    
+    
+    width: 50%;
+    height: 5px; /* Altezza del bordo */
+    background: linear-gradient(to right, #ccc, #ccc02410); /* Gradiente del bordo */
+
+
+}
+.main-c p{
+    
+    font-size: 30px;
+}
+.post{
+    margin-top: 50px;
 }
