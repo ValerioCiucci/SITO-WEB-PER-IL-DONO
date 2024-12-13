@@ -22,9 +22,10 @@
 
 }
 .navbar #logo{
-    height: 100px;
-    width: 400px;
+    height: 100%;
+    width: 25%;
     margin-left: 100px;
+    
 }
 header{
     display: flex;
