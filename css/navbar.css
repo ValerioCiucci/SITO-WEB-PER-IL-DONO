@@ -1,0 +1,308 @@
+*{
+
+    transition: all;
+    transition-duration: 1s;
+}
+
+    
+        a {
+               /* Posiziona il link sopra il div, ma senza cambiare il layout */
+            text-decoration: none;   /* Rimuove la sottolineatura del link *//* Posizionamento relativo per evitare che il link alteri il layout */
+
+          }
+      
+
+
+.navbar{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    height: 15%;
+    width: 100%;
+    z-index: 999;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+.navbar #logo{
+    height: 100%;
+    width: 22%;
+    margin-left: 100px;
+    cursor:pointer
+    
+}
+header{
+    display: flex;
+    flex-direction: column;
+    height: 25vh;
+}
+.main{
+    display:flex ;
+    flex-direction: column;
+
+    height: 100%;
+
+   
+
+}
+.nav{
+    
+    height: 8% !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center!important;
+    align-items: center!important;
+    font-family: "Kanit", sans-serif!important;
+    color: #123452!important;
+    background-color:white!important;
+}
+/* Rende il link neutro, senza influenzare lo stile del bottone */
+a.button-link {
+    color: inherit !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Se vuoi assicurarti che il link non abbia effetti al passaggio del mouse */
+a.button-link:hover,
+a.button-link:active,
+a.button-link:focus {
+    text-decoration: none;
+    color: inherit;
+    background-color: transparent;
+    outline: none; /* Rimuove il bordo su focus (accessibilità) */
+}
+.dropdown_menu-4 .dropdown_item-1 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 60ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-2 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 120ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-3 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 180ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-4 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 240ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-5 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 300ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-1 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 60ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-2 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 120ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-3 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 180ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-4 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 240ms ease-in-out forwards;
+  }
+  .dropdown_menu-4 .dropdown_item-5 {
+    transform-origin: top center;
+    animation: scaleZ 300ms 300ms ease-in-out forwards;
+ 
+    
+  }
+  @-moz-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @-webkit-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @-o-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @-moz-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @-webkit-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @-o-keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  @keyframes scaleZ {
+    0% {
+      opacity: 0;
+      transform: scale(0);
+    }
+    80% {
+      transform: scale(1.07);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  .dropdown {
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+    position: relative;
+    
+    z-index: 100;
+  }
+  .dropdown:hover {
+  
+    cursor: pointer;
+  }
+  .dropdown:hover .dropdown_menu li {
+    display: block;
+  }
+  .dropdown_menu {
+    position: absolute;
+    top: 130%;
+    left: -40px;
+    width: 100%;
+    perspective: 1000px;
+    z-index: -1;
+  }
+  .dropdown_menu li {
+  
+    display: none;
+    color: #fff;
+    background-color: #34495e;
+    padding: 10px 20px;
+    font-size: 16px;
+    opacity: 0;
+    width: 150px;
+  
+   
+  }
+  .dropdown_menu li:hover {
+    background-color: #2980b9;
+  }
+  .dropdown:hover .dropdown_menu--animated {
+    display: block;
+  }
+  .dropdown_menu--animated {
+    display: none;
+  }
+  .dropdown_menu--animated li {
+    display: block;
+    opacity: 1;
+  }
+  .buttons{
+    display: flex;
+        width: 70%;
+        justify-content: space-around;
+    
+    }
+    .button {
+        position: relative !important;
+        cursor: pointer !important;
+        display: flex !important;
+        justify-content: space-around !important;
+        width: 20% !important;
+        align-items: center !important;
+    }
+    .social{
+        border-radius: 15px;
+        border: 1px solid #ccc;
+        height:  60px;
+        width: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      
+    }
+    .nav-right{
+        display: flex;
+        width: 30%;
+        justify-content: space-around ;
+    }
+    .green{
+      color:darkgreen;
+    }
+    .green:hover{
+      color:#123452;
+    }
+    

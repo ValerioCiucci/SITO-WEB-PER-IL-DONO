@@ -1,0 +1,9 @@
+.partners{
+    display: flex;
+    align-items: flex-start;
+    height: 50%;
+    flex-direction: row;
+    flex-wrap: wrap ;
+    
+  
+  }
