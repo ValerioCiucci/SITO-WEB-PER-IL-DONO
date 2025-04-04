@@ -40,8 +40,23 @@ header{
     flex-direction: column;
 
     height: 100%;
+    background: white;
+
 
    
+
+}
+.main::after{
+    
+   
+  content: "";
+  position: absolute;
+  z-index: 0;
+  
+  
+  width: 50%;
+  height: 5px; 
+  background: linear-gradient(to right, #ccc, #ccc02410); 
 
 }
 .nav{
@@ -300,7 +315,9 @@ a.button-link:focus {
         justify-content: space-around ;
     }
     .green{
-      color:darkgreen;
+      background: linear-gradient(-135deg, #015e1d, #1f3084);
+      -webkit-background-clip: text;
+      color: transparent;
     }
     .green:hover{
       color:#123452;
