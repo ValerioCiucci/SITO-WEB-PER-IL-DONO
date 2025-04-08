@@ -254,7 +254,7 @@ a.button-link:focus {
   }
   .dropdown_menu {
     position: absolute;
-    top: 130%;
+    top: 100%;
     left: -40px;
     width: 100%;
     perspective: 1000px;
