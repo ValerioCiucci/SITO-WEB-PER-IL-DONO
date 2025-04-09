@@ -1,10 +1,11 @@
 <?php
-
+session_start(); 
 $servername = "localhost";
 $username = "root"; 
 $password = ""; 
 $dbname = "ildono";
-
+// $_SESSION['error'] = (array)($_SESSION['error'] ?? []);
+// $_SESSION['code'] = (array)($_SESSION['code'] ?? []);
 
 $conn = new mysqli($servername, $username, $password, $dbname);
 
@@ -25,19 +26,67 @@ $check_email->bind_param("s", $email);
 $check_email->execute();
 $check_email->store_result();
 
-if ($check_email->num_rows > 0) {
+
+$anno = date('Y', strtotime($data_nascita));
+
+
+ 
     
-    $check_email->close();
-    $conn->close();
-    exit(); 
-}
+   
+
+    
+    if($anno<1910 || $anno>2010){
+    
+        $_SESSION['error'] ="Data di nascita non valida";
+        $_SESSION['code']='2';
+
+        
+    }
+    
+    
+    
+    
+    if (str_contains($email,'.com' )) {
+        
+    }
+    else if (str_contains($email,'.it' )) {
+        
+    }
+    else
+    if (str_contains($email,'@' )){}
+    
+    
+    else{
+    
+        $_SESSION['error'] ="Email non valida";
+        $_SESSION['code']='1';
+        
+    }
+    
+    if ($check_email->num_rows > 0) {
+        $_SESSION['error'] = "Email già registrata";
+        $_SESSION['code']='1';
+       
+    }
+    
+    if (!empty($_SESSION['error'])) {
+       
+
+      header("Location: ../registrazione.php"); 
+       exit();
+    }
+   
+
+
+
 
 
 $stmt = $conn->prepare("INSERT INTO user (name, surname, date, email, password) VALUES (?, ?, ?, ?, ?)");
 $stmt->bind_param("sssss", $nome, $cognome, $data_nascita, $email, $password);
 
 if ($stmt->execute()) {
-    echo "Registrazione completata con successo!";
+    $_SESSION['success'] = "Registrazione completata!";
+    header("Location: ../registrazione.php");
 } else {
     echo "Errore: " . $stmt->error;
 }

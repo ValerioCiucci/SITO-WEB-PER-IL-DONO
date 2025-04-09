@@ -1,3 +1,12 @@
+<?php
+session_start(); 
+$error = $_SESSION['error'] ?? ''; 
+$success = $_SESSION['success'] ?? ''; 
+$code= $_SESSION['code'] ?? '';
+unset($_SESSION['error'], $_SESSION['success']); 
+
+?>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -43,8 +52,9 @@
 
             </div>
         </div>
+        <div style="height: 50%;background-color: white;" >&nbsp;</div>
+
         <div class="main">
-            <div style="height: 70%;">&nbsp;</div>
             <div class="nav">
                 <div class="buttons">
                    
@@ -105,8 +115,21 @@
 
             <div class="wrapper">
                 <div class="title">
-                   Registrazione
+                <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
                 </div>
+                
+<?php if (!empty($error)): ?>
+    <div class="error-message" pid="<?php echo htmlspecialchars($code);?>">
+        <?php echo htmlspecialchars($error); ?>
+    </div>
+<?php endif; ?>
+
+<?php if (!empty($success)): ?>
+    <div class="success-message" >
+        <?php echo htmlspecialchars($success); ?>
+    </div>
+<?php endif; ?>
+
                 <form action="php/link.php" method="POST">
                     <div class="field">
                         <input type="text" name="name" required>
@@ -154,4 +177,8 @@
         </footer>
     
 </body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+
+<script src='js/script.js'></script>
+
 </html>
