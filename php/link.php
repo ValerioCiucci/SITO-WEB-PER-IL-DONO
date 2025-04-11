@@ -31,10 +31,11 @@ $anno = date('Y', strtotime($data_nascita));
 
 
 if (preg_match('/[A-Z]/', $_POST['password']) && preg_match('/[0-9]/', $_POST['password'])) {
-    $_SESSION['error'] ="La password deve contenere almeno una lettera maiuscola e numeri";
-    $_SESSION['code']='3';
+  
 
 } else {
+    $_SESSION['error'] ="La password deve contenere almeno una lettera maiuscola e avere almeno dei numeri";
+    $_SESSION['code']='3';
 }
     
    

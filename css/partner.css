@@ -1,9 +1,28 @@
 .partners{
     display: flex;
-    align-items: flex-start;
-    height: 50%;
+    align-items: space-around;
+   height: 100%;
     flex-direction: row;
     flex-wrap: wrap ;
-    
-  
+    justify-content: space-around;
+    background-image: url('../img/ildonoimg.png');
+    background-repeat: no-repeat;
+   
+    background-size: 100%;    
+    box-shadow: 10px 10px 300px #ccc;
+  }
+
+  #row{
+    display: flex;
+
+    flex-direction: row;
+  }
+  .card{
+    margin-top:50px; margin-left:100px;height:300px; width: 200px;
+    background-repeat: no-repeat; background-position:50%;
+    box-shadow: 0px 0px 10px black;
+  }
+  .card:hover{
+    box-shadow: 0px 0px 10px #ccc;
+
   }

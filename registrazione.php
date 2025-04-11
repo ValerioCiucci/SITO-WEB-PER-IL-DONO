@@ -9,7 +9,8 @@ unset($_SESSION['error'], $_SESSION['success']);
 
 <!DOCTYPE html>
 <html>
-<head>
+
+
     <head>
         <meta charset='utf-8'>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,15 +34,18 @@ unset($_SESSION['error'], $_SESSION['success']);
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">
     <link rel="icon" href="img/community-logo-design-free-vector-removebg-preview_enhanced.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
     </head>
-</head>
+
 <body>
     
            <!-- NAVBAR -->
     <header>
         
         <div class="navbar">
-            <img id="logo" src="img/logodono-removebg-preview.png" onclick="window.location.href='index2.html'">
+            <img id="logo" src="img/logodono2.png" onclick="window.location.href='index2.html'">
             <div class="nav-right">
                 <div class="button green " onclick="window.location.href='login.html'" >ACCEDI</div>
                             <div class="button green" onclick="window.location.href='registrazione.html'">REGISTRATI</div>
@@ -52,7 +56,7 @@ unset($_SESSION['error'], $_SESSION['success']);
 
             </div>
         </div>
-        <div style="height: 50%;background-color: white;" >&nbsp;</div>
+        <div style="height: 65%;background-color: white;" >&nbsp;</div>
 
         <div class="main">
             <div class="nav">
@@ -152,6 +156,10 @@ unset($_SESSION['error'], $_SESSION['success']);
                    <div class="field">
                       <input type="password" name="password" required>
                       <label>Password</label>
+                      <label id="show-password"><img src="img/show-password.png" alt="" ></label>
+
+
+                    
                    </div>
                    <div class="content">
                       
