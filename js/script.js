@@ -8,18 +8,20 @@ if ($(".mregister .error-message[pid='2']").length > 0) {
 }
 
 if ($(".mregister .error-message[pid='3']").length > 0) {
-    $('input[name="date"]').addClass('red');
+    $('input[name="password"]').addClass('red');
 }
 
 flag=true;
-$("#show-password").click(function(){
+$(".toggle-password").click(function(){
 
     if(flag==true){
-$("img").attr("src","img/hide-password.png")
+$("span img").attr("src","img/eye-slash-svgrepo-com.svg")
+$("input[name='password']").attr("type","text");
 flag=false;
     }
     else{
-        $("img").attr("src","img/show-password.png")
+        $("span img").attr("src","img/eye-svgrepo-com.svg")
+        $("input[name='password']").attr("type","password");
 flag=true;
 
     }

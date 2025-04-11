@@ -1,9 +1,10 @@
 <?php
-session_start(); 
-$error = $_SESSION['error'] ?? ''; 
-$success = $_SESSION['success'] ?? ''; 
-$code= $_SESSION['code'] ?? '';
-unset($_SESSION['error'], $_SESSION['success']); 
+session_start();
+$error = $_SESSION['error'] ?? [];
+$success = $_SESSION['success'] ?? '';
+$code = $_SESSION['code'] ?? [];
+unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
+
 
 ?>
 
@@ -11,8 +12,8 @@ unset($_SESSION['error'], $_SESSION['success']);
 <html>
 
 
-    <head>
-        <meta charset='utf-8'>
+<head>
+    <meta charset='utf-8'>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -35,155 +36,162 @@ unset($_SESSION['error'], $_SESSION['success']);
     <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap" rel="stylesheet">
     <link rel="icon" href="img/community-logo-design-free-vector-removebg-preview_enhanced.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    </head>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
 
 <body>
-    
-           <!-- NAVBAR -->
+
+    <!-- NAVBAR -->
     <header>
-        
+
         <div class="navbar">
             <img id="logo" src="img/logodono2.png" onclick="window.location.href='index2.html'">
             <div class="nav-right">
-                <div class="button green " onclick="window.location.href='login.html'" >ACCEDI</div>
-                            <div class="button green" onclick="window.location.href='registrazione.html'">REGISTRATI</div>
+                <div class="button green " onclick="window.location.href='login.php'">ACCEDI</div>
+                <div class="button green" onclick="window.location.href='registrazione.php'">REGISTRATI</div>
                 <div class="social"><a href="http://www.facebook.com/coopsociale.ildono"><img src="img/facebook.png"
                             style="background-color: white;" alt="" height="50px" width="50px"></a></div>
-                            
+
 
 
             </div>
         </div>
-        <div style="height: 65%;background-color: white;" >&nbsp;</div>
+        <div style="height: 65%;background-color: white;">&nbsp;</div>
 
         <div class="main">
             <div class="nav">
                 <div class="buttons">
-                   
+
                     <div class="button dropdown dropdown-4">
                         <div>
                             <li class="dropdown dropdown-4">
                                 CHI SIAMO
                                 <ul class="dropdown_menu dropdown_menu-4">
                                     <li class="dropdown_item-1">LAVORA CON NOI</li>
-    
-    
+
+
                                 </ul>
                             </li>
                         </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
-    
-                       
+
+
                     </div>
-    
-    
-                      <div class="button" onclick="window.location.href='partners.html'">DONA IL TUO 5 PER MILLE</div>
-    
-    
-                     <div class="button"   onclick="window.location.href='partners.html'"
-                     >PARTNERS</div>
-                     <div class="button" onclick="window.location.href='partners.html'" >CONTATTI</div>
+
+
+                    <div class="button" onclick="window.location.href='partners.html'">DONA IL TUO 5 PER MILLE</div>
+
+
+                    <div class="button" onclick="window.location.href='partners.html'">PARTNERS</div>
+                    <div class="button" onclick="window.location.href='partners.html'">CONTATTI</div>
                     <div class="button dropdown dropdown-4">
                         <div>
                             <li class="dropdown dropdown-4">
                                 I NOSTRI SERVIZI
                                 <ul class="dropdown_menu dropdown_menu-4">
-                                    <li class="dropdown_item-1" onclick="window.location.href='partners.html'">PORTA SOCIALE</li>
-                                    <li class="dropdown_item-2" onclick="window.location.href='partners.html'">SPORTELLO IMMIGRATI</li>
-                                    <li class="dropdown_item-3" onclick="window.location.href='partners.html'">SPORTELLO BADANTI</li>
-                                    <li class="dropdown_item-4" onclick="window.location.href='partners.html'">SERVIZI SOCIO-EDUCATIVI PRIMA INFANZIA</li>
-    
-    
+                                    <li class="dropdown_item-1" onclick="window.location.href='partners.html'">PORTA
+                                        SOCIALE</li>
+                                    <li class="dropdown_item-2" onclick="window.location.href='partners.html'">SPORTELLO
+                                        IMMIGRATI</li>
+                                    <li class="dropdown_item-3" onclick="window.location.href='partners.html'">SPORTELLO
+                                        BADANTI</li>
+                                    <li class="dropdown_item-4" onclick="window.location.href='partners.html'">SERVIZI
+                                        SOCIO-EDUCATIVI PRIMA INFANZIA</li>
+
+
                                 </ul>
                             </li>
-    
-    
-    
-    
+
+
+
+
                         </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
                     </div>
-    
+
                 </div>
-    
+
             </div>
 
     </header>
 
-    
-         <!-- NAVBAR -->
 
-         
+    <!-- NAVBAR -->
 
-         <div class="mregister">
 
-            <div class="wrapper">
-                <div class="title">
+
+    <div class="mregister">
+
+        <div class="wrapper">
+            <div class="title">
                 <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
+            </div>
+
+            <?php if (!empty($error)): ?>
+                <?php foreach ($error as $index => $err): ?>
+                    <div class="error-message" pid="<?php echo htmlspecialchars($code[$index] ?? ''); ?>">
+                        <?php echo htmlspecialchars($err); ?>
+                    </div>
+                <?php endforeach; ?>
+            <?php endif; ?>
+
+            <?php if (!empty($success)): ?>
+                <div class="success-message">
+                    <?php echo htmlspecialchars($success); ?>
                 </div>
-                
-<?php if (!empty($error)): ?>
-    <div class="error-message" pid="<?php echo htmlspecialchars($code);?>">
-        <?php echo htmlspecialchars($error); ?>
+            <?php endif; ?>
+
+            <form action="php/link.php" method="POST">
+                <div class="field">
+                    <input type="text" name="name" required>
+                    <label>Nome</label>
+                </div>
+                <div class="field">
+                    <input type="text" name="surname" required>
+                    <label>Cognome</label>
+                </div>
+                <div class="field" onclick="document.getElementById('birthdate').focus()">
+                    <input id="birthdate" type="text" name="date" required onfocus="(this.type='date')"
+                        onblur="(this.type='text')">
+                    <label>Data di nascita</label>
+                </div>
+
+                <div class="field">
+                    <input type="text" name="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="field">
+                    <input type="password" name="password" required>
+                    <label>Password</label>
+                    <span class="toggle-password">
+                        <img src="img/eye-svgrepo-com.svg" alt="Mostra/Nascondi password">
+                    </span>
+
+
+
+                </div>
+                <div class="content">
+
+                    <div class="pass-link">
+                    </div>
+                </div>
+                <div class="field">
+                    <input type="submit" value="REGISTRATI">
+                </div>
+                <div class="signup-link">
+                    Sei già registrato? <a href="login.php">Accedi</a>
+                </div>
+            </form>
+        </div>
+
+
+
     </div>
-<?php endif; ?>
-
-<?php if (!empty($success)): ?>
-    <div class="success-message" >
-        <?php echo htmlspecialchars($success); ?>
-    </div>
-<?php endif; ?>
-
-                <form action="php/link.php" method="POST">
-                    <div class="field">
-                        <input type="text" name="name" required>
-                        <label>Nome</label>
-                     </div>
-                     <div class="field">
-                        <input type="text" name="surname" required>
-                        <label>Cognome</label>
-                     </div>
-                     <div class="field" onclick="document.getElementById('birthdate').focus()">
-                        <input id="birthdate" type="text" name="date" required   onfocus="(this.type='date')"  onblur="(this.type='text')"
-                        >
-                        <label>Data di nascita</label>
-                     </div>
-                     
-                   <div class="field">
-                      <input type="text" name="email" required>
-                      <label>Email</label>
-                   </div>
-                   <div class="field">
-                      <input type="password" name="password" required>
-                      <label>Password</label>
-                      <label id="show-password"><img src="img/show-password.png" alt="" ></label>
-
-
-                    
-                   </div>
-                   <div class="content">
-                      
-                      <div class="pass-link">
-                      </div>
-                   </div>
-                   <div class="field">
-                      <input type="submit" value="REGISTRATI">
-                   </div>
-                   <div class="signup-link">
-                      Sei già registrato? <a href="#">Accedi</a>
-                   </div>
-                </form>
-             </div>
-             
-
-
-         </div>
-         <footer>
-            <div>© Il Dono Cooperativa Sociale</div>
-            <div><img src="img/phone-removebg-preview.png" width="50px" height="30px" alt="">+39 0774 436061</div>
+    <footer>
+        <div>© Il Dono Cooperativa Sociale</div>
+        <div><img src="img/phone-removebg-preview.png" width="50px" height="30px" alt="">+39 0774 436061</div>
         <div>Email : ildonocoop@tiscali.it</div>
-        </footer>
-    
+    </footer>
+
 </body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
 
