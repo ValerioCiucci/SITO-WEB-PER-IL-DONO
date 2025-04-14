@@ -40,7 +40,7 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 
-<body>
+
 
     <!-- NAVBAR -->
     <header>
@@ -57,7 +57,7 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
             </div>
         </div>
-        <div style="height: 65%;background-color: white;">&nbsp;</div>
+        <div class="separator">&nbsp;</div>
 
         <div class="main">
             <div class="nav">
@@ -118,7 +118,7 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
     <!-- NAVBAR -->
 
 
-
+    <body>
     <div class="mregister">
 
         <div class="wrapper">
@@ -186,13 +186,14 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
     </div>
+    
+</body>
     <footer>
         <div>© Il Dono Cooperativa Sociale</div>
         <div><img src="img/phone-removebg-preview.png" width="50px" height="30px" alt="">+39 0774 436061</div>
         <div>Email : ildonocoop@tiscali.it</div>
     </footer>
 
-</body>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
 
 <script src='js/script.js'></script>

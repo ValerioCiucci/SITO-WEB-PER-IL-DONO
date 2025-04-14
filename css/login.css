@@ -4,16 +4,22 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+@media screen and (max-width:1920px) and (max-height:1080px) {
+  .mregister{
+    margin-bottom: 250px;
+  }
+}
 .mregister{
   font-family: 'Poppins', sans-serif;
 
-  display: grid;
   height: 100%;
   width: 100%;
   place-items: center;
   background-image: url("/img/community-logo-design-free-vector-removebg-preview_enhanced.png");
   background-size: cover;
 }
+
 ::selection{
   background: #4158d0;
   color: #fff;
