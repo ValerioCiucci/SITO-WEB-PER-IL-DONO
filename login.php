@@ -57,7 +57,7 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
             </div>
         </div>
-        <div style="height: 65%;background-color: white;">&nbsp;</div>
+        <div class="separator">&nbsp;</div>
 
         <div class="main">
             <div class="nav">
@@ -120,56 +120,59 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
     <div class="mregister">
+        <div class="mr1">
+            <img src="img/84d30135-ca90-4120-bea6-818213799a67.png" alt="" >
+        </div>
+        <div class="mr2">
+            <div class="wrapper">
+                <div class="title">
+                    <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
+                </div>
 
-        <div class="wrapper">
-            <div class="title">
-                <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
-            </div>
+                <?php if (!empty($error)): ?>
 
-            <?php if (!empty($error)): ?>
-              
                     <div class="error-message" pid="<?php echo htmlspecialchars($code ?? ''); ?>">
                         <?php echo htmlspecialchars($error); ?>
                     </div>
-               
-            <?php endif; ?>
 
-            <?php if (!empty($success)): ?>
-                <div class="success-message">
-                    <?php echo htmlspecialchars($success); ?>
-                </div>
-            <?php endif; ?>
+                <?php endif; ?>
 
-            <form action="php/link2.php" method="POST">
-               
-                <div class="field">
-                    <input type="text" name="email" required>
-                    <label>Email</label>
-                </div>
-                <div class="field">
-                    <input type="password" name="password" required>
-                    <label>Password</label>
-                    <span class="toggle-password">
-                        <img src="img/eye-svgrepo-com.svg" alt="Mostra/Nascondi password">
-                    </span>
-
-
-
-                </div>
-                <div class="content">
-
-                    <div class="pass-link">
+                <?php if (!empty($success)): ?>
+                    <div class="success-message">
+                        <?php echo htmlspecialchars($success); ?>
                     </div>
-                </div>
-                <div class="field">
-                    <input type="submit" value="ACCEDI">
-                </div>
-                <div class="signup-link">
-                    Non sei registrato? <a href="registrazione.php">Registrati</a>
-                </div>
-            </form>
-        </div>
+                <?php endif; ?>
 
+                <form action="php/link2.php" method="POST">
+
+                    <div class="field">
+                        <input type="text" name="email" required>
+                        <label>Email</label>
+                    </div>
+                    <div class="field">
+                        <input type="password" name="password" required>
+                        <label>Password</label>
+                        <span class="toggle-password">
+                            <img src="img/eye-svgrepo-com.svg" alt="Mostra/Nascondi password">
+                        </span>
+
+
+
+                    </div>
+                    <div class="content">
+
+                        <div class="pass-link">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <input type="submit" value="ACCEDI">
+                    </div>
+                    <div class="signup-link">
+                        Non sei registrato? <a href="registrazione.php">Registrati</a>
+                    </div>
+                </form>
+            </div>
+        </div>
 
 
     </div>

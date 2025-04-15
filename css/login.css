@@ -7,17 +7,25 @@
 
 @media screen and (max-width:1920px) and (max-height:1080px) {
   .mregister{
-    margin-bottom: 250px;
   }
 }
 .mregister{
   font-family: 'Poppins', sans-serif;
+display: flex;
+justify-content: flex-end;
 
-  height: 100%;
+align-items: center;
+  
   width: 100%;
   place-items: center;
-  background-image: url("/img/community-logo-design-free-vector-removebg-preview_enhanced.png");
-  background-size: cover;
+background-repeat: no-repeat;
+background-size: cover;
+background-position-y:50%;
+background-size: contain;
+background-position: 50%;
+
+
+  
 }
 
 ::selection{
@@ -26,12 +34,12 @@
 }
 .wrapper{
   width: 380px;
-
+  
   background: #fff;
   border-radius: 15px;
   box-shadow: 0px 15px 20px rgba(0,0,0,0.1);
   margin-top: 10%;
-  margin-bottom: 10%;
+  
 
 }
 .wrapper .title{
@@ -166,4 +174,21 @@ span img{
   left: 280px;
   top:15px;
   
+}
+.mr1{
+  width: 50%;
+  box-shadow: 3px 0px 0px orange;
+
+}
+.mr1 img{
+width: 100%;
+}
+.mr2{
+  height: 100%;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image:url('../img/freepik__upload__88897_enhanced.jpeg') ;                                                                                    
+
 }
