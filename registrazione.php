@@ -150,10 +150,22 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
                     <input type="text" name="surname" required>
                     <label>Cognome</label>
                 </div>
+             
                 <div class="field" onclick="document.getElementById('birthdate').focus()">
                     <input id="birthdate" type="text" name="date" required onfocus="(this.type='date')"
                         onblur="(this.type='text')">
                     <label>Data di nascita</label>
+                </div>
+                <div class="field">
+                    <select name="genere" id="genere" required>
+                        <option value=""></option>
+                        <option value="uomo">Uomo</option>
+                        <option value="donna">Donna</option>
+                        <option value="altro">Altro</option>
+                        <option value="non_specificato">Preferisco non dirlo</option>
+                    </select>
+                    <label for="genere">Seleziona il genere:</label>
+
                 </div>
 
                 <div class="field">

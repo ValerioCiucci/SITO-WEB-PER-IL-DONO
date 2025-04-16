@@ -34,7 +34,7 @@ $anno = date('Y', strtotime($data_nascita));
 
 
 
-if (preg_match('/[A-Z]/', $_POST['password']) && preg_match('/[0-9]/', $_POST['password']) && str_word_count($_POST['password'])>=7) {
+if (preg_match('/[A-Z]/', $_POST['password']) && preg_match('/[0-9]/', $_POST['password']) && strlen($_POST['password'])>=7) {
   
 
 } else {
