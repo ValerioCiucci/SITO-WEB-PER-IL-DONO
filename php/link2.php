@@ -27,7 +27,7 @@ if ($result->num_rows === 1) {
     if (password_verify($input_password, $user['password'])) {
        
         $_SESSION['user_id'] = $user['id'];
-        header("Location: ../index2.html");
+        header("Location: ../link3.php");
         exit();
     } else {
         

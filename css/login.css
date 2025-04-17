@@ -53,7 +53,7 @@ height: 90vh;
   margin-top: 20px;
   position: relative;
 }
-.wrapper form .field input{
+.wrapper form .field input ,select{
   height: 100%;
   width: 100%;
   outline: none;
@@ -63,7 +63,7 @@ height: 90vh;
   border-radius: 25px;
   transition: all 0.3s ease;
 }
-.wrapper form .field input:focus,
+.wrapper form .field input:focus,select:focus,select:valid,
 form .field input:valid{
   border-color: #4158d0;
 }
@@ -79,13 +79,17 @@ form .field input:valid{
   transition: all 0.3s ease;
 }
 form .field input:focus ~ label:not(#show-password),
-form .field input:valid ~ label:not(#show-password){
+form .field input:valid ~ label:not(#show-password),select:focus ~ label:not(#show-password),select:focus ~ label,select:valid ~ label:not(#show-password){
   top: 0%;
   font-size: 16px;
   color: #4158d0;
   background: #fff;
   transform: translateY(-50%);
 }
+
+
+
+
 form .content{
   display: flex;
   width: 100%;
