@@ -42,85 +42,86 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
 
-    <!-- NAVBAR -->
-    <header>
+<!-- NAVBAR -->
+<header>
 
-        <div class="navbar">
-            <img id="logo" src="img/logodono2.png" onclick="window.location.href='index2.html'">
-            <div class="nav-right">
-                <div class="button green " onclick="window.location.href='login.php'">ACCEDI</div>
-                <div class="button green" onclick="window.location.href='registrazione.php'">REGISTRATI</div>
-                <div class="social"><a href="http://www.facebook.com/coopsociale.ildono"><img src="img/facebook.png"
-                            style="background-color: white;" alt="" height="50px" width="50px"></a></div>
+    <div class="navbar">
+        <img id="logo" src="img/logodono2.png" onclick="window.location.href='index2.html'">
+        <div class="nav-right">
+            <div class="button green " onclick="window.location.href='login.php'">ACCEDI</div>
+            <div class="button green" onclick="window.location.href='registrazione.php'">REGISTRATI</div>
+            <div class="social"><a href="http://www.facebook.com/coopsociale.ildono"><img src="img/facebook.png"
+                        style="background-color: white;" alt="" height="50px" width="50px"></a></div>
 
 
 
-            </div>
         </div>
-        <div class="separator">&nbsp;</div>
+    </div>
+    <div class="separator">&nbsp;</div>
 
-        <div class="main">
-            <div class="nav">
-                <div class="buttons">
+    <div class="main">
+        <div class="nav">
+            <div class="buttons">
 
-                    <div class="button dropdown dropdown-4">
-                        <div>
-                            <li class="dropdown dropdown-4">
-                                CHI SIAMO
-                                <ul class="dropdown_menu dropdown_menu-4">
-                                    <li class="dropdown_item-1">LAVORA CON NOI</li>
-
-
-                                </ul>
-                            </li>
-                        </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
+                <div class="button dropdown dropdown-4">
+                    <div>
+                        <li class="dropdown dropdown-4">
+                            CHI SIAMO
+                            <ul class="dropdown_menu dropdown_menu-4">
+                                <li class="dropdown_item-1">LAVORA CON NOI</li>
 
 
-                    </div>
+                            </ul>
+                        </li>
+                    </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
 
 
-                    <div class="button" onclick="window.location.href='partners.html'">DONA IL TUO 5 PER MILLE</div>
+                </div>
 
 
-                    <div class="button" onclick="window.location.href='partners.html'">PARTNERS</div>
-                    <div class="button" onclick="window.location.href='partners.html'">CONTATTI</div>
-                    <div class="button dropdown dropdown-4">
-                        <div>
-                            <li class="dropdown dropdown-4">
-                                I NOSTRI SERVIZI
-                                <ul class="dropdown_menu dropdown_menu-4">
-                                    <li class="dropdown_item-1" onclick="window.location.href='partners.html'">PORTA
-                                        SOCIALE</li>
-                                    <li class="dropdown_item-2" onclick="window.location.href='partners.html'">SPORTELLO
-                                        IMMIGRATI</li>
-                                    <li class="dropdown_item-3" onclick="window.location.href='partners.html'">SPORTELLO
-                                        BADANTI</li>
-                                    <li class="dropdown_item-4" onclick="window.location.href='partners.html'">SERVIZI
-                                        SOCIO-EDUCATIVI PRIMA INFANZIA</li>
+                <div class="button" onclick="window.location.href='partners.html'">DONA IL TUO 5 PER MILLE</div>
 
 
-                                </ul>
-                            </li>
+                <div class="button" onclick="window.location.href='partners.html'">PARTNERS</div>
+                <div class="button" onclick="window.location.href='partners.html'">CONTATTI</div>
+                <div class="button dropdown dropdown-4">
+                    <div>
+                        <li class="dropdown dropdown-4">
+                            I NOSTRI SERVIZI
+                            <ul class="dropdown_menu dropdown_menu-4">
+                                <li class="dropdown_item-1" onclick="window.location.href='partners.html'">PORTA
+                                    SOCIALE</li>
+                                <li class="dropdown_item-2" onclick="window.location.href='partners.html'">SPORTELLO
+                                    IMMIGRATI</li>
+                                <li class="dropdown_item-3" onclick="window.location.href='partners.html'">SPORTELLO
+                                    BADANTI</li>
+                                <li class="dropdown_item-4" onclick="window.location.href='partners.html'">SERVIZI
+                                    SOCIO-EDUCATIVI PRIMA INFANZIA</li>
+
+
+                            </ul>
+                        </li>
 
 
 
 
-                        </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
-                    </div>
-
+                    </div> <img src="img/Arrow-down.svg" height="15px" width="15px" alt="">
                 </div>
 
             </div>
 
-    </header>
+        </div>
+
+</header>
 
 
-    <!-- NAVBAR -->
+<!-- NAVBAR -->
 
 
-    <body>
+<body>
+
+
     <div class="mregister">
-
         <div class="wrapper">
             <div class="title">
                 <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
@@ -186,13 +187,13 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
     </div>
-    
+
 </body>
-    <footer>
-        <div>© Il Dono Cooperativa Sociale</div>
-        <div><img src="img/phone-removebg-preview.png" width="50px" height="30px" alt="">+39 0774 436061</div>
-        <div>Email : ildonocoop@tiscali.it</div>
-    </footer>
+<footer>
+    <div>© Il Dono Cooperativa Sociale</div>
+    <div><img src="img/phone-removebg-preview.png" width="50px" height="30px" alt="">+39 0774 436061</div>
+    <div>Email : ildonocoop@tiscali.it</div>
+</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
 
