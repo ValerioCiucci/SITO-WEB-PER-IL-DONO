@@ -120,8 +120,7 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
     <div class="mregister">
-        <div class="mr1">
-            <img src="img/84d30135-ca90-4120-bea6-818213799a67.png" alt="" >
+        <div class="mr1">&nbsp;
         </div>
         <div class="mr2">
             <div class="wrapper">

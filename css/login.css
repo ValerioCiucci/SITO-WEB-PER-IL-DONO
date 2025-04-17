@@ -15,16 +15,8 @@ display: flex;
 justify-content: flex-end;
 
 align-items: center;
+height: 90vh;
   
-  width: 100%;
-  place-items: center;
-background-repeat: no-repeat;
-background-size: cover;
-background-position-y:50%;
-background-size: contain;
-background-position: 50%;
-
-
   
 }
 
@@ -38,7 +30,7 @@ background-position: 50%;
   background: #fff;
   border-radius: 15px;
   box-shadow: 0px 15px 20px rgba(0,0,0,0.1);
-  margin-top: 10%;
+
   
 
 }
@@ -177,11 +169,15 @@ span img{
 }
 .mr1{
   width: 50%;
-  box-shadow: 3px 0px 0px orange;
-
+ background-image: url("../img/84d30135-ca90-4120-bea6-818213799a67.png");
+ background-size: cover;
+ height: 100%;
+ border-right: 3px solid orange;
 }
 .mr1 img{
 width: 100%;
+height: 100%;
+
 }
 .mr2{
   height: 100%;

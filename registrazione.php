@@ -122,69 +122,73 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
     <div class="mregister">
-        <div class="wrapper">
-            <div class="title">
-                <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
+        <div class="mr1">&nbsp;
+        </div>
+        <div class="mr2">
+
+            <div class="wrapper">
+                <div class="title">
+                    <img src="img/community-logo-design-free-vector-removebg-preview_enhanced.png" width="30%">
+                </div>
+
+                <?php if (!empty($error)): ?>
+                    <?php foreach ($error as $index => $err): ?>
+                        <div class="error-message" pid="<?php echo htmlspecialchars($code[$index] ?? ''); ?>">
+                            <?php echo htmlspecialchars($err); ?>
+                        </div>
+                    <?php endforeach; ?>
+                <?php endif; ?>
+
+                <?php if (!empty($success)): ?>
+                    <div class="success-message">
+                        <?php echo htmlspecialchars($success); ?>
+                    </div>
+                <?php endif; ?>
+
+                <form action="php/link.php" method="POST">
+                    <div class="field">
+                        <input type="text" name="name" required>
+                        <label>Nome</label>
+                    </div>
+                    <div class="field">
+                        <input type="text" name="surname" required>
+                        <label>Cognome</label>
+                    </div>
+                    <div class="field" onclick="document.getElementById('birthdate').focus()">
+                        <input id="birthdate" type="text" name="date" required onfocus="(this.type='date')"
+                            onblur="(this.type='text')">
+                        <label>Data di nascita</label>
+                    </div>
+
+                    <div class="field">
+                        <input type="text" name="email" required>
+                        <label>Email</label>
+                    </div>
+                    <div class="field">
+                        <input type="password" name="password" required>
+                        <label>Password</label>
+                        <span class="toggle-password">
+                            <img src="img/eye-svgrepo-com.svg" alt="Mostra/Nascondi password">
+                        </span>
+
+
+
+                    </div>
+                    <div class="content">
+
+                        <div class="pass-link">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <input type="submit" value="REGISTRATI">
+                    </div>
+                    <div class="signup-link">
+                        Sei già registrato? <a href="login.php">Accedi</a>
+                    </div>
+                </form>
             </div>
 
-            <?php if (!empty($error)): ?>
-                <?php foreach ($error as $index => $err): ?>
-                    <div class="error-message" pid="<?php echo htmlspecialchars($code[$index] ?? ''); ?>">
-                        <?php echo htmlspecialchars($err); ?>
-                    </div>
-                <?php endforeach; ?>
-            <?php endif; ?>
-
-            <?php if (!empty($success)): ?>
-                <div class="success-message">
-                    <?php echo htmlspecialchars($success); ?>
-                </div>
-            <?php endif; ?>
-
-            <form action="php/link.php" method="POST">
-                <div class="field">
-                    <input type="text" name="name" required>
-                    <label>Nome</label>
-                </div>
-                <div class="field">
-                    <input type="text" name="surname" required>
-                    <label>Cognome</label>
-                </div>
-                <div class="field" onclick="document.getElementById('birthdate').focus()">
-                    <input id="birthdate" type="text" name="date" required onfocus="(this.type='date')"
-                        onblur="(this.type='text')">
-                    <label>Data di nascita</label>
-                </div>
-
-                <div class="field">
-                    <input type="text" name="email" required>
-                    <label>Email</label>
-                </div>
-                <div class="field">
-                    <input type="password" name="password" required>
-                    <label>Password</label>
-                    <span class="toggle-password">
-                        <img src="img/eye-svgrepo-com.svg" alt="Mostra/Nascondi password">
-                    </span>
-
-
-
-                </div>
-                <div class="content">
-
-                    <div class="pass-link">
-                    </div>
-                </div>
-                <div class="field">
-                    <input type="submit" value="REGISTRATI">
-                </div>
-                <div class="signup-link">
-                    Sei già registrato? <a href="login.php">Accedi</a>
-                </div>
-            </form>
         </div>
-
-
 
     </div>
 
