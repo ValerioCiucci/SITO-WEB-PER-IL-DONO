@@ -1,5 +1,5 @@
-<<?php
-session_start();
+<?php
+
 $id=$_SESSION['user_id'] ?? '';
 
 $servername = "localhost";
@@ -16,7 +16,7 @@ if ($conn->connect_error) {
 
 
 
-$stmt = $conn->prepare("SELECT nickname,picture FROM user WHERE id = ?");
+$stmt = $conn->prepare("SELECT email,picture FROM user WHERE id = ?");
 $stmt->bind_param("s", $id);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -32,7 +32,7 @@ if ($result->num_rows === 1) {
    else{
     $_SESSION['picture']=$user['picture'];
    }
-    header("Location: ../index3.php");
+   
 
 
 }

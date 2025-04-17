@@ -6,9 +6,32 @@
 }
 
 @media screen and (max-width:1920px) and (max-height:1080px) {
+  .errors{
+   
+  }
+  .wrapper{
+
+  transform: scale(0.8);
+
+  
+  }
+  .wrapper div{
+    
+  }
+  
+ 
+  .field{
+    
+
+  }
   .mregister{
+    height: 110vh !important;
+
+
   }
 }
+
+
 .mregister{
   font-family: 'Poppins', sans-serif;
 display: flex;
@@ -145,7 +168,7 @@ form .signup-link a:hover{
   text-decoration: underline;
 }
 .error-message{
-  background: #ffebee; color: #d32f2f; padding: 10px; box-shadow: 0px 0px 2px red; border-left: 4px solid #d32f2f;
+  background: #ffebee; color: #d32f2f; padding: 10px; box-shadow: 0px 0px 2px red; border-left: 4px solid #d32f2f; width: 100%;
 }
 .success-message{
   background: #e8f5e9; color: #2e7d32; padding: 10px; margin-bottom: 20px; border-left: 4px solid #2e7d32;
@@ -173,10 +196,14 @@ span img{
 }
 .mr1{
   width: 50%;
- background-image: url("../img/84d30135-ca90-4120-bea6-818213799a67.png");
+ background-image: url("../img/dd1d81ef-a0a6-424c-bf32-33fa4ea88d38.png");
+ background-position-x: center;
+ background-repeat: no-repeat;
  background-size: cover;
  height: 100%;
- border-right: 3px solid orange;
+ box-shadow: 0px 0px 10px orange;
+ position: relative;
+ z-index: 1;
 }
 .mr1 img{
 width: 100%;

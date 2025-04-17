@@ -1,9 +1,9 @@
-<?php
+<?php include 'php/link3.php';
 session_start();
-$nickname=$_SESSION['nickname'] ?? '';
-$picture=$_SESSION['picture'] ?? '';
+$nickname = $_SESSION['nickname'] ?? '';
+$picture = $_SESSION['picture'] ?? '';
 
- ?>
+?>
 
 <!DOCTYPE html>
 <html lang="it">
@@ -44,15 +44,15 @@ $picture=$_SESSION['picture'] ?? '';
             <img id="logo" src="img/logodono2.png" onclick="window.location.href='index2.html'">
             <div class="nav-right">
 
+                <div class="profile">
+                    <div>
+                        <?php echo htmlspecialchars($nickname); ?>
+                    </div>
+                    <div id="picture">
+                        <img src="<?php echo htmlspecialchars($picture); ?>" alt="">
+                    </div>
 
-<div> 
-    <?php echo htmlspecialchars($nickname); ?>
-</div>
-<div> 
-   <img src="<?php echo htmlspecialchars($picture); ?>" alt=""> 
-</div>
-
- 
+                </div>
 
 
 

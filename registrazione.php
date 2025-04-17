@@ -132,12 +132,17 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
                 </div>
 
                 <?php if (!empty($error)): ?>
-                    <?php foreach ($error as $index => $err): ?>
-                        <div class="error-message" pid="<?php echo htmlspecialchars($code[$index] ?? ''); ?>">
-                            <?php echo htmlspecialchars($err); ?>
-                        </div>
-                    <?php endforeach; ?>
+                    <div class="errors">
+                        <?php foreach ($error as $index => $err): ?>
+
+                            <div class="error-message" pid="<?php echo htmlspecialchars($code[$index] ?? ''); ?>">
+                                <?php echo htmlspecialchars($err); ?>
+                            </div>
+
+                        <?php endforeach; ?>
+                    </div>
                 <?php endif; ?>
+
 
                 <?php if (!empty($success)): ?>
                     <div class="success-message">
@@ -159,6 +164,16 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
                             onblur="(this.type='text')">
                         <label>Data di nascita</label>
                     </div>
+                    <div class="field">
+                        <select name="gender" required>
+                            <option value=""></option>
+                            <option value="uomo">Uomo</option>
+                            <option value="donna">Donna</option>
+                            <option value="altro">Altro</option>
+                            <option value="pnd">Preferisco non dirlo</option>
+                        </select>
+                        <label>Genere</label>
+                    </div>
 
                     <div class="field">
                         <input type="text" name="email" required>
@@ -174,9 +189,16 @@ unset($_SESSION['error'], $_SESSION['success'], $_SESSION['code']);
 
 
                     </div>
-                    <div class="content">
 
+
+                    <div class="content">
+                        
                         <div class="pass-link">
+
+                        </div>
+                        <div>
+                            <input type="checkbox" name="accetto" value="no" required>
+                            <span>Accetto i termini delle condizioni</span>
                         </div>
                     </div>
                     <div class="field">
