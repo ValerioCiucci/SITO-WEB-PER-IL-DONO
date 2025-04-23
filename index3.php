@@ -1,5 +1,5 @@
 <?php include 'php/link3.php';
-session_start();
+
 $nickname = $_SESSION['nickname'] ?? '';
 $picture = $_SESSION['picture'] ?? '';
 
