@@ -1,0 +1,22 @@
+.dashboard{
+    display: flex;
+ 
+height: 100%;
+
+
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+    border-right: 1px solid #ccc;
+ 
+    
+}
+menu div{
+    display: flex;
+    width:  100%;
+}
+.logo{ display: flex;
+    justify-content: center;
+}
