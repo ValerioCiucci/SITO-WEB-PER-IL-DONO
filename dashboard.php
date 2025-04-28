@@ -1,3 +1,14 @@
+<?php include 'php/link3.php';
+
+$nickname = $_SESSION['nickname'] ?? '';
+$picture = $_SESSION['picture'] ?? '';
+$name = $_SESSION['name'] ?? '';
+$surname = $_SESSION['surname'] ?? '';
+$date = $_SESSION['date'] ?? '';
+$gender = $_SESSION['gender'] ?? '';
+
+?>
+
 <head>
     <meta charset='utf-8'>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,7 +21,6 @@
     <title>Il Dono Coop</title>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <link rel='stylesheet' type='text/css' media='screen' href='css/style2.css'>
-    <link rel='stylesheet' type='text/css' media='screen' href='css/navbar.css'>
     <link rel='stylesheet' type='text/css' media='screen' href='css/footer.css'>
 
     <link rel='stylesheet' type='text/css' media='screen' href='css/styleDropdown.css'>
@@ -35,12 +45,31 @@
 <div class="dashboard">
     <div class="menu">
         <div class="logo">
-        <img src="img/logodono2.png" alt="" height="100px" width="100px"></div>
-        <div>Informazioni personali</div>
-        <div>Visualizza cedolini</div>
-        <div>Impostazioni</div>
+            <img src="img/logodono2.png" alt="" onclick="window.location.href='index2.html'" height="100px"
+                width="100px">
+        </div>
+        <div class="button">Informazioni personali</div>
+        <div class="button">Visualizza cedolini</div>
+        <div class="button">Impostazioni</div>
     </div>
-    <div class="page"></div>
+    <div class="page" pid="1">
+        <div class="info">
+            <div>
+                <p>Informazioni di base</p>
+            </div>
+            <div><?php echo $nickname ?></div>
+            <div><?php echo $name ?></div>
+            <div><?php echo $surname ?></div>
+            <div><?php echo $date ?></div>
+            <div><?php echo $gender ?></div>
+
+            <div><img src="<?php echo $picture ?>" alt="" width="100px" height="100px" style="border-radius:50%"></div>
+
+        </div>
+
+
+
+    </div>
 </div>
 
 

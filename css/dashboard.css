@@ -19,4 +19,28 @@ menu div{
 }
 .logo{ display: flex;
     justify-content: center;
+    margin-bottom: 50px;
+}
+.logo img{
+    cursor: pointer;
+}
+
+.button{
+
+    border-bottom: 1px solid #ccc;
+    padding: 1px;
+    font-family: "Kanit", sans-serif!important;
+    font-size: 18px;
+    margin-left: 5px;
+
+}
+.button:hover{
+    background-color: #123452;
+    color:white;
+    cursor: pointer;
+}
+.info{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 30px;
 }

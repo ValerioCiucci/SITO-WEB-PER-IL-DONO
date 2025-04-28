@@ -49,7 +49,7 @@ $picture = $_SESSION['picture'] ?? '';
                         <?php echo htmlspecialchars($nickname); ?>
                     </div>
                     <div id="picture">
-                        <img src="<?php echo htmlspecialchars($picture); ?>" alt="">
+                        <img src="<?php echo htmlspecialchars($picture); ?>" alt="" onclick="window.location.href='dashboard.php'">
                     </div>
 
                 </div>
