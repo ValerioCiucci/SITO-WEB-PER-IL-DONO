@@ -54,19 +54,36 @@ $gender = $_SESSION['gender'] ?? '';
     </div>
     <div class="page" pid="1">
         <div class="info">
-            <div>
-                <p>Informazioni di base</p>
-            </div>
-            <div><?php echo $nickname ?></div>
-            <div><?php echo $name ?></div>
-            <div><?php echo $surname ?></div>
-            <div><?php echo $date ?></div>
-            <div><?php echo $gender ?></div>
+            <div class="title">
 
-            <div><img src="<?php echo $picture ?>" alt="" width="100px" height="100px" style="border-radius:50%"></div>
+                <div>
+                    <p>Informazioni di base</p>
+                </div> <img src="img/pencil.png" alt="" id='edit' width="40px" height="40px" style="border-radius:50%;border: 1px solid black; padding:5px">
+
+            </div>
+
+
+
+            <div>Nome: <?php echo $name ?></div>
+            <div>Cognome: <?php echo $surname ?></div>
+            <div>Data di nascita: <?php echo $date ?></div>
+            <div>Genere: <?php echo $gender ?></div>
+
+            <div><img src="<?php echo $picture ?>" alt="" width="100px" height="100px" style="border-radius:50%;margin-top:20px"></div>
 
         </div>
+        <div class="info">
+        <div class="title">
 
+<div>
+    <p>Dati di accesso</p>
+</div> <img src="img/pencil.png" alt="" id='edit' width="40px" height="40px" style="border-radius:50%;border: 1px solid black; padding:5px">
+
+</div>
+
+            <div>Email: <?php echo $nickname ?></div>
+            <div>Password: •••••••••••••••</div>
+        </div>
 
 
     </div>

@@ -43,4 +43,34 @@ menu div{
     border: 1px solid #ccc;
     border-radius: 10px;
     padding: 30px;
+    display: flex;
+    flex-direction: column;
+    
+    width: 50%;
+    margin-left: 50px;
+    margin-top: 50px;
+    font-family: "Kanit", sans-serif!important;
+
+
+}
+#edit:hover{
+  
+    filter: invert(60%) sepia(100%) saturate(1557%) hue-rotate(0deg) brightness(106%) contrast(101%);
+    background-color: white;
+    
+
+    cursor: pointer;
+
+}
+.title{
+    display: flex;
+    justify-content: space-between;
+}
+
+.page{
+    width: 100%;
+    display: flex;
+    
+    flex-direction: column;
+ 
 }
